@@ -4,6 +4,16 @@
   const localizedVideoIds = {
     shopify: {},
     woocommerce: {
+      cs: "l88KyLoiTyE",
+      da: "HrqBYP4ronA",
+      de: "e71xg7v6s_o",
+      es: "REUh_ydgTOc",
+      fi: "1ovgt7lFuXE",
+      fr: "kKh-P_ZykAM",
+      it: "57NqFpIw8BU",
+      ja: "YfsgrOs7xMc",
+      ko: "k8rUDw6iXJE",
+      nb: "WKQOUv1dM7o",
       "pt-PT": "6ec6gJ-dz2Q",
     },
   };
