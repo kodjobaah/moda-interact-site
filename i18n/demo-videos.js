@@ -3,7 +3,9 @@
 
   const localizedVideoIds = {
     shopify: {},
-    woocommerce: {},
+    woocommerce: {
+      "pt-PT": "6ec6gJ-dz2Q",
+    },
   };
   const englishUrls = new WeakMap();
   const videoIdPattern = /^[A-Za-z0-9_-]{11}$/;
