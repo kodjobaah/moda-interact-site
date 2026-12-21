@@ -51,6 +51,12 @@ open "file://$(pwd)/pricing.html?lang=fr"
 
 On a deployed site, URLs such as `pricing.html?lang=pt-BR` directly select a locale. A manual selector choice is remembered across pages.
 
+## Localized product demos
+
+Add each verified YouTube video ID to its platform in `demo-videos.js` using the exact locale code, such as `pt-PT` or `pt-BR`. Use the ID from the individual video URL. The homepage updates the player and its YouTube link when the visitor selects a language. A platform uses the English video in `index.html` whenever the selected locale has no configured video.
+
+Preview a configured demo with `index.html?lang=pt-PT#demo`, then switch languages and check the player and YouTube link.
+
 ## Legal pages
 
 Privacy and Terms are localised for usability. Non-English versions display a notice that the translation is provided for convenience and that the English version governs in the event of conflict or inconsistency.
