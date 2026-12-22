@@ -430,7 +430,37 @@ footer {
 
 /* Pricing page */
 .pricing-hero {
-  padding-bottom: 34px;
+  padding-bottom: 10px;
+}
+
+.pricing-hero h1 {
+  overflow-wrap: anywhere;
+}
+
+[data-pricing-endpoint] .plan-card,
+[data-pricing-endpoint] .ladder-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+[data-pricing-endpoint] .plan-price {
+  font-size: clamp(27px, 3vw, 40px);
+  letter-spacing: -0.035em;
+}
+
+[data-pricing-endpoint] .price-period {
+  display: block;
+  margin: 6px 0 0;
+}
+
+[data-pricing-endpoint] .pack-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+[data-pricing-endpoint] .pack-bar strong {
+  flex-shrink: 0;
 }
 
 .pricing-hero-grid {
@@ -569,7 +599,7 @@ footer {
 
 .plan-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
   align-items: stretch;
 }
@@ -999,7 +1029,7 @@ footer {
 
 @media (max-width: 1080px) {
   .plan-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .topup-showcase,
@@ -1038,7 +1068,10 @@ footer {
 }
 
 @media (max-width: 740px) {
-  .plan-grid,
+  .plan-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .faq-grid,
   .benefit-grid,
   .topup-circles {

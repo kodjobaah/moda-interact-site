@@ -392,6 +392,7 @@
     setLocale,
     getLocale: () =>
       document.documentElement.dataset.modaLocale || DEFAULT_LOCALE,
+    translate,
     supportedLocales: () => Object.keys(catalog.languages),
     normaliseLocale,
   };
