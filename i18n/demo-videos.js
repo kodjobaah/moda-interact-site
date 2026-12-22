@@ -2,7 +2,13 @@
   "use strict";
 
   const localizedVideoIds = {
-    shopify: {},
+    shopify: {
+      de: "ywAPi2i1oH0",
+      en: "_M-a9leJd94",
+      es: "AOlGHjwCz2M",
+      ja: "qJPIrP6IKnw",
+      "pt-PT": "KZiobhXzAIs",
+    },
     woocommerce: {
       cs: "l88KyLoiTyE",
       da: "HrqBYP4ronA",
