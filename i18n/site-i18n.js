@@ -375,10 +375,7 @@
     wrapper.appendChild(button);
     wrapper.appendChild(menu);
 
-    const adminLink = [...nav.querySelectorAll("a")].find(
-      (anchor) => normaliseSource(anchor.textContent) === "UI - Admin",
-    );
-    nav.insertBefore(wrapper, adminLink || null);
+    nav.appendChild(wrapper);
     updateSelector(locale);
   }
 

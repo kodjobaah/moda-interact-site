@@ -2,7 +2,13 @@
   "use strict";
 
   const localizedVideoIds = {
-    shopify: {},
+    shopify: {
+      de: "ywAPi2i1oH0",
+      en: "_M-a9leJd94",
+      es: "AOlGHjwCz2M",
+      ja: "qJPIrP6IKnw",
+      "pt-PT": "KZiobhXzAIs",
+    },
     woocommerce: {
       cs: "l88KyLoiTyE",
       da: "HrqBYP4ronA",
@@ -14,7 +20,15 @@
       ja: "YfsgrOs7xMc",
       ko: "k8rUDw6iXJE",
       nb: "WKQOUv1dM7o",
+      nl: "Y6lzsKCR9N4",
+      pl: "2YXfDh4lUbs",
+      "pt-BR": "-URFRa-u-ZE",
       "pt-PT": "6ec6gJ-dz2Q",
+      sv: "51G1TW4J-ZE",
+      th: "XDrZuT2OKTU",
+      tr: "-lgiKvcac4g",
+      "zh-Hans": "9pxUG4YhW74",
+      "zh-Hant": "Xu1pWECcKhE",
     },
   };
   const englishUrls = new WeakMap();
