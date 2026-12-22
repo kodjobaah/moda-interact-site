@@ -246,6 +246,15 @@ h1 {
   color: var(--muted);
 }
 
+.download-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--brand-800);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .badge {
   display: inline-block;
   font-size: 12px;
