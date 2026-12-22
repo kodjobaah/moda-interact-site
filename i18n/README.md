@@ -38,7 +38,7 @@ node i18n/check-locale-resolution.js
 
 The builder fails if a locale has missing/extra keys or if `--check` finds that the generated bundle is stale.
 
-Pricing proposal copy without reviewed translations intentionally uses the existing English-source fallback. Remove obsolete pricing translations from locale catalogues so other locales cannot display conflicting prices or production terms.
+The pricing page translates its interface from the site catalogues. It requests plan descriptions, highlights, prices and credit amounts from the public pricing API for the selected locale.
 
 ## Local testing
 
