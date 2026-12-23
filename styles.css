@@ -246,6 +246,10 @@ h1 {
   color: var(--muted);
 }
 
+#product .card p + p {
+  margin-top: 12px;
+}
+
 .download-link {
   display: inline-block;
   margin-top: 12px;
