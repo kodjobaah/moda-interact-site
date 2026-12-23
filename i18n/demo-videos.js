@@ -8,7 +8,7 @@
       de: "ywAPi2i1oH0",
       en: "_M-a9leJd94",
       es: "AOlGHjwCz2M",
-      ja: "qJPIrP6IKnw",
+      ja: "PEgN9l9hdKk",
       nl: "ejiwYzcQLeY",
       "pt-PT": "KZiobhXzAIs",
       "zh-Hans": "stqDz9A5Kp4",
