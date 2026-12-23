@@ -16,6 +16,7 @@
   "Download the WooCommerce plugin": "WooCommerce 플러그인 다운로드",
   "Recommend relevant products during recovery conversations. Include an eligible discount in the WhatsApp message so the customer can return to their basket with the discount applied.": "구매를 다시 안내하는 대화에서 관련 상품을 추천하세요. 적용 가능한 할인을 WhatsApp 메시지에 포함하면 고객은 할인이 적용된 장바구니로 돌아갈 수 있습니다.",
   "WhatsApp messaging": "WhatsApp 메시징",
+  "Moda Interact handles WhatsApp setup for you. You don't need to create a WhatsApp Business account, register a dedicated phone number, write your own templates, or configure Meta webhooks. Once you connect your store and enable recovery, Moda Interact can send branded WhatsApp messages to customers who opt in.": "Moda Interact가 WhatsApp 설정을 대신 처리합니다. WhatsApp Business 계정을 만들거나 전용 전화번호를 등록하거나 메시지 템플릿을 작성하거나 Meta 웹훅을 설정할 필요가 없습니다. 스토어를 연결하고 장바구니 복구를 활성화하면 Moda Interact가 수신에 동의한 고객에게 스토어 브랜드가 반영된 WhatsApp 메시지를 보낼 수 있습니다.",
   "Choose when to reach out yourself or automate your recovery messages. For example, create a discount for items in a specific abandoned basket, then send that customer a recovery message with the offer.": "고객에게 연락할 시점을 직접 정하거나 메시지 발송을 자동화할 수 있습니다. 예를 들어 특정 고객이 남겨 둔 장바구니의 상품에 할인을 만든 뒤, 해당 고객에게 혜택을 안내하는 메시지를 보낼 수 있습니다.",
   "AI-assisted conversations": "AI 지원 대화",
   "The AI replies in the customer's language on WhatsApp. For example, a customer can chat in French while you use built-in translation to read the conversation in German.": "AI는 WhatsApp에서 고객의 언어로 답변합니다. 예를 들어 고객이 프랑스어로 대화하면 판매자는 내장 번역 기능을 이용해 대화를 독일어로 읽을 수 있습니다.",
