@@ -113,6 +113,8 @@
   "Every 30 days": "每 30 天",
   "Lifetime recovery credits": "终身有效的挽回点数",
   "Recovery credits every 30 days": "每 30 天的挽回点数",
+  "Available promotions": "可用优惠",
+  "Claims close {date}": "领取截止时间：{date}",
   "{n} recovery credits": "{n} 个挽回点数",
   "9. Moda Interact for Shopify": "9. Shopify 版 Moda Interact",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "商家连接 Shopify 店铺后，Moda Interact 会处理店铺标识符、应用设置和账单信息。为挽回未完成的购买，我们会处理 Shopify 提供的买家信息，或通过店铺的同意设置收集的买家信息。这些信息可能包括 Shopify 客户 ID、姓名、电子邮件地址、电话号码、购物车中的商品和金额，以及结账或订单状态。",

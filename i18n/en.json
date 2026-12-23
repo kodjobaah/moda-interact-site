@@ -113,6 +113,8 @@
   "Every 30 days": "Every 30 days",
   "Lifetime recovery credits": "Lifetime recovery credits",
   "Recovery credits every 30 days": "Recovery credits every 30 days",
+  "Available promotions": "Available promotions",
+  "Claims close {date}": "Claims close {date}",
   "{n} recovery credits": "{n} recovery credits",
   "9. Moda Interact for Shopify": "9. Moda Interact for Shopify",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.",

@@ -113,6 +113,8 @@
   "Every 30 days": "30日ごと",
   "Lifetime recovery credits": "有効期限のない復旧クレジット",
   "Recovery credits every 30 days": "30日ごとに付与される復旧クレジット",
+  "Available promotions": "利用可能なキャンペーン",
+  "Claims close {date}": "申し込み期限：{date}",
   "{n} recovery credits": "復旧クレジット {n} 件分",
   "9. Moda Interact for Shopify": "9. Shopify 向け Moda Interact",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "加盟店が Shopify ストアを連携すると、Moda Interact はストア識別子、アプリの設定、請求情報を処理します。未完了の購入を促すため、Shopify が提供する情報やストアの同意設定を通じて収集された購入者情報を処理します。対象には、Shopify の顧客 ID、氏名、メールアドレス、電話番号、カート内の商品と金額、購入手続きや注文のステータスが含まれることがあります。",

@@ -113,6 +113,8 @@
   "Every 30 days": "Var 30:e dag",
   "Lifetime recovery credits": "Återställningskrediter som gäller på livstid",
   "Recovery credits every 30 days": "Återställningskrediter var 30:e dag",
+  "Available promotions": "Tillgängliga kampanjer",
+  "Claims close {date}": "Erbjudandet kan nyttjas till {date}",
   "{n} recovery credits": "{n} återställningskrediter",
   "9. Moda Interact for Shopify": "9. Moda Interact för Shopify",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "När en handlare ansluter en Shopify-butik behandlar Moda Interact butiksidentifierare, appinställningar och faktureringsuppgifter. För att återvinna avbrutna köp behandlar vi köparuppgifter från Shopify eller från butikens samtyckesinställningar. Det kan omfatta köparens Shopify-kundnummer, namn, e-postadress, telefonnummer, varor och belopp i varukorgen samt köpets eller orderns status.",

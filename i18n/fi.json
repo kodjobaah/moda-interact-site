@@ -113,6 +113,8 @@
   "Every 30 days": "30 päivän välein",
   "Lifetime recovery credits": "Elinikäiset palautuskrediitit",
   "Recovery credits every 30 days": "Palautuskrediitit 30 päivän välein",
+  "Available promotions": "Saatavilla olevat tarjoukset",
+  "Claims close {date}": "Lunastettavissa {date} asti",
   "{n} recovery credits": "{n} palautuskrediittiä",
   "9. Moda Interact for Shopify": "9. Moda Interact Shopifylle",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "Kun kauppias yhdistää Shopify-kaupan, Moda Interact käsittelee kaupan tunnisteita, sovelluksen asetuksia ja laskutustietoja. Keskeytyneiden ostosten palauttamiseksi käsittelemme Shopifyn toimittamia tai kaupan suostumusasetusten kautta kerättyjä ostajatietoja. Näitä voivat olla Shopify-asiakastunnus, nimi, sähköpostiosoite, puhelinnumero, ostoskorin tuotteet ja arvo sekä ostoksen tai tilauksen tila.",
