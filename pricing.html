@@ -47,6 +47,7 @@
 
     <main
       data-pricing-endpoint="https://api.modainteract.com/v1/public/pricing"
+      data-promotions-endpoint="https://api.modainteract.com/v1/public/promotions"
     >
       <section class="hero pricing-hero">
         <div class="container">
@@ -80,6 +81,13 @@
         </div>
       </section>
 
+      <section class="section" id="promotions" hidden>
+        <div class="container">
+          <h2>Available promotions</h2>
+          <div class="plan-grid" id="promotion-grid" data-i18n-ignore></div>
+        </div>
+      </section>
+
       <template id="plan-template">
         <article class="plan-card">
           <div class="plan-header">
@@ -99,6 +107,14 @@
         <article class="ladder-card">
           <h3></h3>
           <ul class="pack-bars"></ul>
+        </article>
+      </template>
+
+      <template id="promotion-template">
+        <article class="ladder-card">
+          <h3></h3>
+          <p></p>
+          <strong></strong>
         </article>
       </template>
     </main>

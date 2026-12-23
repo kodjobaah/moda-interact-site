@@ -6,12 +6,16 @@
   const packs = document.querySelector("#packs");
   const planGrid = document.querySelector("#plan-grid");
   const packGrid = document.querySelector("#pack-grid");
+  const promotions = document.querySelector("#promotions");
+  const promotionGrid = document.querySelector("#promotion-grid");
+  const promotionTemplate = document.querySelector("#promotion-template");
   const planTemplate = document.querySelector("#plan-template");
   const packTemplate = document.querySelector("#pack-template");
   const loading = document.querySelector("#pricing-loading");
   const error = document.querySelector("#pricing-error");
   const { translate, getLocale } = window.ModaI18n;
   let currentRequest;
+  let promotionRequest;
 
   function formatAmount(amountMinor, currency, locale) {
     return new Intl.NumberFormat(locale, {
@@ -134,10 +138,75 @@
     }
   }
 
+  async function loadPromotions(locale) {
+    promotionRequest?.abort();
+    const request = new AbortController();
+    promotionRequest = request;
+    const timeout = window.setTimeout(() => request.abort(), 8000);
+    promotions.hidden = true;
+    promotionGrid.replaceChildren();
+
+    try {
+      const url = new URL(main.dataset.promotionsEndpoint);
+      url.searchParams.set("locale", locale);
+      const response = await fetch(url, {
+        signal: request.signal,
+        credentials: "omit",
+      });
+      if (!response.ok) return;
+
+      const catalogue = await response.json();
+      if (
+        promotionRequest !== request ||
+        catalogue.schemaVersion !== 1 ||
+        catalogue.locale !== locale ||
+        !Array.isArray(catalogue.promotions) ||
+        catalogue.promotions.length === 0
+      ) {
+        return;
+      }
+
+      const number = new Intl.NumberFormat(locale);
+      const date = new Intl.DateTimeFormat(locale, {
+        dateStyle: "medium",
+        timeStyle: "short",
+      });
+      const cards = catalogue.promotions.map((promotion) => {
+        const card = promotionTemplate.content.cloneNode(true);
+        card.querySelector("h3").textContent = promotion.title;
+        card.querySelector("p").textContent = promotion.description;
+        const details = [
+          translate(locale, "{n} recovery credits").replace(
+            "{n}",
+            number.format(promotion.recoveryCredits),
+          ),
+        ];
+        if (promotion.planName) {
+          details.unshift(translate(locale, promotion.planName));
+        }
+        details.push(
+          translate(locale, "Claims close {date}").replace(
+            "{date}",
+            date.format(new Date(promotion.claimClosesAt)),
+          ),
+        );
+        card.querySelector("strong").textContent = details.join(" · ");
+        return card;
+      });
+      promotionGrid.replaceChildren(...cards);
+      promotions.hidden = false;
+    } catch {
+      // Pricing is still available when the promotions catalogue cannot load.
+    } finally {
+      window.clearTimeout(timeout);
+    }
+  }
+
   document.querySelector("#pricing-retry").addEventListener("click", () => {
     void loadPricing(getLocale());
   });
   window.addEventListener("moda:language-changed", ({ detail: { locale } }) => {
     void loadPricing(locale);
+    void loadPromotions(locale);
   });
 })();
