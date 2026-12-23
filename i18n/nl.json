@@ -113,6 +113,8 @@
   "Every 30 days": "Elke 30 dagen",
   "Lifetime recovery credits": "Levenslang hersteltegoed",
   "Recovery credits every 30 days": "Hersteltegoed elke 30 dagen",
+  "Available promotions": "Beschikbare promoties",
+  "Claims close {date}": "Aanvragen mogelijk tot {date}",
   "{n} recovery credits": "{n} tegoedeenheden voor herstel",
   "9. Moda Interact for Shopify": "9. Moda Interact voor Shopify",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "Wanneer een winkelier een Shopify-winkel koppelt, verwerkt Moda Interact winkelidentificatoren, app-instellingen en factuurgegevens. Voor het herstellen van afgebroken aankopen verwerken we klantgegevens van Shopify of gegevens die via de toestemmingsinstellingen van de winkel zijn verzameld. Dit kan gaan om het Shopify-klantnummer, de naam, het e-mailadres en telefoonnummer, de artikelen en waarde van het winkelmandje en de status van de checkout of bestelling.",

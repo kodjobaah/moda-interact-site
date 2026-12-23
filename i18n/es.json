@@ -113,6 +113,8 @@
   "Every 30 days": "Cada 30 días",
   "Lifetime recovery credits": "Créditos de recuperación de por vida",
   "Recovery credits every 30 days": "Créditos de recuperación cada 30 días",
+  "Available promotions": "Promociones disponibles",
+  "Claims close {date}": "Disponible hasta el {date}",
   "{n} recovery credits": "{n} créditos de recuperación",
   "9. Moda Interact for Shopify": "9. Moda Interact para Shopify",
   "When a merchant connects a Shopify store, Moda Interact processes store identifiers, app configuration and billing information. For checkout recovery, we process buyer information provided by Shopify or collected through the store’s consent controls. This can include the buyer’s Shopify customer ID, name, email address, telephone number, checkout items and value, and checkout or order status.": "Cuando un comercio conecta una tienda Shopify, Moda Interact trata los identificadores de la tienda, la configuración de la aplicación y los datos de facturación. Para recuperar compras abandonadas, tratamos datos del comprador facilitados por Shopify o recogidos a través de los controles de consentimiento de la tienda. Estos pueden incluir el identificador de cliente de Shopify, el nombre, la dirección de correo electrónico, el número de teléfono, los artículos y el valor del carrito y el estado de la compra o del pedido.",
