@@ -69,7 +69,11 @@
       "zh-Hans": "QSS95IoRXVE",
       "zh-Hant": "zlSm2_7DXYE",
     },
-    shopify: {},
+    shopify: {
+      da: "oZdRqfyyO-4",
+      de: "_HKdIIUDfEE",
+      en: "x1Fp2MoMtKw",
+    },
   };
   const englishUrls = new WeakMap();
   const videoIdPattern = /^[A-Za-z0-9_-]{11}$/;
