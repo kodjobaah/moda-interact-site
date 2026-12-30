@@ -46,8 +46,49 @@
       "zh-Hant": "Xu1pWECcKhE",
     },
   };
+  const targetedOutreachVideoIds = {
+    woocommerce: {
+      cs: "JmW_YoqkXwM",
+      da: "q146nShJtnE",
+      de: "QYFE-GJE2Ig",
+      en: "eBisbjuEMXg",
+      es: "91BvWZgEkgg",
+      fi: "nkcSoSr5bWc",
+      fr: "c5QTVZJQtMw",
+      it: "SxGwLUMQFCg",
+      ja: "QQgd4znnxX0",
+      ko: "XUVfW4FPCgE",
+      nb: "0A-tI19zaSQ",
+      nl: "iMcSyOQ0KVc",
+      pl: "DjnKA77ce6o",
+      "pt-BR": "nzaDB37lMsg",
+      "pt-PT": "wzFunGPbn1w",
+      sv: "k-tJI9P0Vgc",
+      th: "HEAJFb03Xuo",
+      tr: "sQWi4lyWCc8",
+      "zh-Hans": "QSS95IoRXVE",
+      "zh-Hant": "zlSm2_7DXYE",
+    },
+    shopify: {},
+  };
   const englishUrls = new WeakMap();
   const videoIdPattern = /^[A-Za-z0-9_-]{11}$/;
+
+  function updateVideo(player, watchLink, embedUrl, watchUrl) {
+    if (player.getAttribute("src") !== embedUrl) {
+      player.setAttribute("src", embedUrl);
+    }
+    if (watchLink.getAttribute("href") !== watchUrl) {
+      watchLink.setAttribute("href", watchUrl);
+    }
+  }
+
+  function youtubeUrls(videoId) {
+    return {
+      embed: `https://www.youtube.com/embed/${videoId}`,
+      watch: `https://www.youtube.com/watch?v=${videoId}`,
+    };
+  }
 
   window.addEventListener("moda:language-changed", ({ detail: { locale } }) => {
     document.querySelectorAll("[data-demo-platform]").forEach((demo) => {
@@ -66,19 +107,31 @@
       const videoId = localizedVideoIds[demo.dataset.demoPlatform]?.[locale];
       const hasLocalizedVideo =
         typeof videoId === "string" && videoIdPattern.test(videoId);
-      const embedUrl = hasLocalizedVideo
-        ? `https://www.youtube.com/embed/${videoId}`
-        : fallback.embed;
-      const watchUrl = hasLocalizedVideo
-        ? `https://www.youtube.com/watch?v=${videoId}`
-        : fallback.watch;
-
-      if (player.getAttribute("src") !== embedUrl) {
-        player.setAttribute("src", embedUrl);
-      }
-      if (watchLink.getAttribute("href") !== watchUrl) {
-        watchLink.setAttribute("href", watchUrl);
-      }
+      const urls = hasLocalizedVideo ? youtubeUrls(videoId) : fallback;
+      updateVideo(player, watchLink, urls.embed, urls.watch);
     });
+
+    const outreachDemos = document.querySelector(".targeted-outreach-demos");
+    if (!outreachDemos) return;
+
+    outreachDemos
+      .querySelectorAll("[data-targeted-outreach-platform]")
+      .forEach((demo) => {
+        const videos = targetedOutreachVideoIds[demo.dataset.targetedOutreachPlatform];
+        const videoId = videos?.[locale];
+        const player = demo.querySelector("iframe");
+        const watchLink = demo.querySelector("a");
+
+        demo.hidden = typeof videoId !== "string" || !videoIdPattern.test(videoId);
+        if (demo.hidden) {
+          player.removeAttribute("src");
+          watchLink.removeAttribute("href");
+          return;
+        }
+
+        const urls = youtubeUrls(videoId);
+        updateVideo(player, watchLink, urls.embed, urls.watch);
+      });
+    outreachDemos.hidden = !outreachDemos.querySelector("article:not([hidden])");
   });
 })();
