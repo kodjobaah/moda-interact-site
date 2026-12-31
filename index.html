@@ -22,10 +22,10 @@
     />
     <link rel="shortcut icon" href="favicon.ico" />
     <link rel="apple-touch-icon" href="assets/favicon.png" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="i18n/translations.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261231-conversation-demos" />
+    <script src="i18n/translations.js?v=20261231-launch-copy" defer></script>
     <script src="i18n/site-i18n.js" defer></script>
-    <script src="i18n/demo-videos.js?v=20261223-shopify-all-20" defer></script>
+    <script src="i18n/demo-videos.js?v=20261231-conversation-demos" defer></script>
   </head>
   <body>
     <header>
@@ -100,21 +100,8 @@
                 customers who opt in.
               </p>
             </article>
-            <article class="card">
-              <h3>Targeted outreach</h3>
-              <p>
-                Turn off automatic outreach to approve the first WhatsApp
-                message yourself. Review abandoned checkout totals and
-                prioritise higher-value baskets.
-              </p>
-              <p>
-                Create a coupon for the basket in your store. Once it
-                appears in Moda Interact, select it in recovery settings,
-                then approve the first message for that checkout.
-              </p>
-            </article>
-            <article class="card">
-              <h3>AI-assisted conversations</h3>
+            <article class="card" id="ai-assisted-conversations">
+              <h3 id="ai-assisted-conversations-title">AI-assisted conversations</h3>
               <p>
                 The AI replies in the customer's language on WhatsApp. For
                 example, a customer can chat in French while you use
@@ -127,6 +114,60 @@
                 the same thread. Text messages are moderated throughout to
                 help keep the conversation respectful.
               </p>
+              <div class="conversation-demo" data-conversation-demo hidden>
+                <div class="video-wrap">
+                  <iframe
+                    title="AI-assisted conversations"
+                    aria-labelledby="ai-assisted-conversations-title"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+                <p><a>Watch on YouTube</a></p>
+              </div>
+            </article>
+            <article class="card" id="targeted-outreach">
+              <h3>Targeted outreach</h3>
+              <p>
+                Turn off automatic outreach to approve the first WhatsApp
+                message yourself. Review abandoned checkout totals and
+                prioritise higher-value baskets.
+              </p>
+              <p>
+                Create a coupon for the basket in your store. Once it
+                appears in Moda Interact, select it in recovery settings,
+                then approve the first message for that checkout.
+              </p>
+              <div class="targeted-outreach-demos" hidden>
+                <article data-targeted-outreach-platform="woocommerce" hidden>
+                  <h4>WooCommerce</h4>
+                  <div class="video-wrap">
+                    <iframe
+                      title="WooCommerce"
+                      loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen
+                    ></iframe>
+                  </div>
+                  <p><a>Watch on YouTube</a></p>
+                </article>
+                <article data-targeted-outreach-platform="shopify" hidden>
+                  <h4>Shopify</h4>
+                  <div class="video-wrap">
+                    <iframe
+                      title="Shopify"
+                      loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen
+                    ></iframe>
+                  </div>
+                  <p><a>Watch on YouTube</a></p>
+                </article>
+              </div>
             </article>
           </div>
         </div>
@@ -137,46 +178,43 @@
           <span class="badge">How it works</span>
           <h2>From store event to customer conversation.</h2>
           <p class="section-intro">
-            Moda Interact is being built to help merchants bring storefront
-            activity, messaging and automation together in one workflow.
+            Moda Interact connects your Shopify or WooCommerce store to
+            WhatsApp so you can recover abandoned checkouts and manage customer
+            conversations in one place.
           </p>
           <div class="split">
             <div class="panel">
               <div class="flow">
                 <div class="flow-item">
-                  <strong>1. Commerce event</strong><br />Shopify triggers an
-                  event such as an abandoned checkout or customer action.
+                  <strong>1. Commerce event</strong><br />Moda Interact detects
+                  an abandoned checkout in your Shopify or WooCommerce store.
                 </div>
                 <div class="flow-item">
-                  <strong>2. Workflow logic</strong><br />Moda Interact applies
-                  the configured merchant workflow and engagement rules.
+                  <strong>2. Workflow logic</strong><br />Your recovery settings
+                  determine when Moda Interact sends the first message and
+                  whether it needs your approval.
                 </div>
                 <div class="flow-item">
-                  <strong>3. Messaging</strong><br />The platform sends or
-                  manages the appropriate customer communication, tailored to
-                  the specific event context. For example, if a customer
-                  abandons multiple baskets, the conversation can be specific to
-                  the exact abandoned basket instead of sending a generic
-                  reminder.
+                  <strong>3. Messaging</strong><br />If the customer has opted
+                  in, Moda Interact sends a WhatsApp reminder with a link back
+                  to that checkout.
                 </div>
                 <div class="flow-item">
-                  <strong>4. Ongoing engagement</strong><br />Responses can
-                  continue through AI-assisted or structured conversational
-                  flows.
+                  <strong>4. Ongoing engagement</strong><br />The AI answers
+                  customer questions on WhatsApp. You can take over the
+                  conversation and hand it back to the AI from the app.
                 </div>
               </div>
             </div>
             <div class="panel">
-              <h3>What Moda Interact aims to do</h3>
+              <h3>What you can do with Moda Interact</h3>
               <p>
-                Moda Interact is focused on helping businesses automate customer
-                communication in a way that is relevant, timely and connected to
-                e-commerce activity.
+                Follow up on abandoned checkouts, recommend relevant products
+                and offer eligible discounts in WhatsApp.
               </p>
               <p>
-                The platform is intended to support use cases such as
-                abandoned-cart recovery, customer follow-up, message-triggered
-                workflows and AI-assisted support interactions.
+                Track recovery activity and review customer conversations from
+                your Moda Interact dashboard.
               </p>
             </div>
           </div>
@@ -235,10 +273,8 @@
         <span class="badge">Company</span>
         <h2>Software for e-commerce messaging workflows.</h2>
         <p class="section-intro">
-          Moda Interact Ltd develops software products and supporting technology
-          services for e-commerce businesses. The company is building tools that
-          integrate platforms such as Shopify and WooCommerce with messaging
-          channels including WhatsApp.
+          Moda Interact Ltd provides WhatsApp checkout recovery and AI-assisted
+          messaging for Shopify and WooCommerce stores.
         </p>
         <a class="button primary" href="contact.html">Get in touch</a>
       </section>
