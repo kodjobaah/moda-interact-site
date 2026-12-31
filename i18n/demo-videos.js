@@ -92,6 +92,28 @@
       "zh-Hant": "k5xdA6jLSDs",
     },
   };
+  const conversationVideoIds = {
+    cs: "b9CmmMfTUAU",
+    da: "4Fm1yYUL27Q",
+    de: "K6geP9LiJ_0",
+    en: "IUm60M7kfPw",
+    es: "jMstkR0K0qs",
+    fi: "4skWfjM7aDA",
+    fr: "GNw87Zq62KI",
+    it: "6ay6mKih8WM",
+    ja: "Z_psq674Rzw",
+    ko: "0PrLe9Hf9TI",
+    nb: "t90CVBF2tsU",
+    nl: "yUeNEj0KifA",
+    pl: "ZIiuM-8oZVo",
+    "pt-BR": "mFFoF_8DluM",
+    "pt-PT": "t2Miq48GA6s",
+    sv: "XX2YaOt9H8c",
+    th: "LXAohOcKEDo",
+    tr: "yHLyXgY6zJg",
+    "zh-Hans": "GU0uS3OJQGs",
+    "zh-Hant": "_P56_2SkRIY",
+  };
   const englishUrls = new WeakMap();
   const videoIdPattern = /^[A-Za-z0-9_-]{11}$/;
 
@@ -109,6 +131,21 @@
       embed: `https://www.youtube.com/embed/${videoId}`,
       watch: `https://www.youtube.com/watch?v=${videoId}`,
     };
+  }
+
+  function updateLocalizedDemo(demo, videoId) {
+    const player = demo.querySelector("iframe");
+    const watchLink = demo.querySelector("a");
+
+    demo.hidden = typeof videoId !== "string" || !videoIdPattern.test(videoId);
+    if (demo.hidden) {
+      player.removeAttribute("src");
+      watchLink.removeAttribute("href");
+      return;
+    }
+
+    const urls = youtubeUrls(videoId);
+    updateVideo(player, watchLink, urls.embed, urls.watch);
   }
 
   window.addEventListener("moda:language-changed", ({ detail: { locale } }) => {
@@ -132,6 +169,11 @@
       updateVideo(player, watchLink, urls.embed, urls.watch);
     });
 
+    const conversationDemo = document.querySelector("[data-conversation-demo]");
+    if (conversationDemo) {
+      updateLocalizedDemo(conversationDemo, conversationVideoIds[locale]);
+    }
+
     const outreachDemos = document.querySelector(".targeted-outreach-demos");
     if (!outreachDemos) return;
 
@@ -139,19 +181,7 @@
       .querySelectorAll("[data-targeted-outreach-platform]")
       .forEach((demo) => {
         const videos = targetedOutreachVideoIds[demo.dataset.targetedOutreachPlatform];
-        const videoId = videos?.[locale];
-        const player = demo.querySelector("iframe");
-        const watchLink = demo.querySelector("a");
-
-        demo.hidden = typeof videoId !== "string" || !videoIdPattern.test(videoId);
-        if (demo.hidden) {
-          player.removeAttribute("src");
-          watchLink.removeAttribute("href");
-          return;
-        }
-
-        const urls = youtubeUrls(videoId);
-        updateVideo(player, watchLink, urls.embed, urls.watch);
+        updateLocalizedDemo(demo, videos?.[locale]);
       });
     outreachDemos.hidden = !outreachDemos.querySelector("article:not([hidden])");
   });
