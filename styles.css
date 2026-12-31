@@ -250,18 +250,19 @@ h1 {
   margin-top: 12px;
 }
 
-@media (min-width: 901px) {
-  #product .card-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
+#ai-assisted-conversations,
 #targeted-outreach {
   grid-column: 1 / -1;
 }
 
+#ai-assisted-conversations > p,
 #targeted-outreach > p {
   max-width: 760px;
+}
+
+.conversation-demo {
+  max-width: 900px;
+  margin-top: 24px;
 }
 
 .targeted-outreach-demos:not([hidden]) {
@@ -282,6 +283,7 @@ h1 {
   color: var(--brand-900);
 }
 
+.conversation-demo .video-wrap,
 .targeted-outreach-demos .video-wrap {
   margin-bottom: 8px;
   padding: 0;
