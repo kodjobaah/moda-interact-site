@@ -260,6 +260,75 @@ h1 {
   max-width: 760px;
 }
 
+#recommendations,
+#cross-border-comparison {
+  scroll-margin-top: 96px;
+}
+
+.recommendation-guidance p + h3 {
+  margin-top: 18px;
+}
+
+.recommendation-example blockquote {
+  margin: 0 0 14px;
+  padding: 14px 16px;
+  border-inline-start: 3px solid var(--brand-600);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--brand-100);
+  color: var(--brand-900);
+}
+
+.comparison-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.comparison-scroll:focus-visible {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 3px;
+}
+
+.comparison-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.comparison-table th {
+  color: var(--brand-900);
+}
+
+.comparison-table thead th {
+  background: var(--surface-soft);
+}
+
+.comparison-table th[scope="row"] {
+  width: 19%;
+}
+
+.comparison-table .comparison-highlight {
+  width: 30%;
+  background: var(--brand-100);
+  color: var(--brand-900);
+}
+
+.comparison-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
 .conversation-demo {
   max-width: 900px;
   margin-top: 24px;
