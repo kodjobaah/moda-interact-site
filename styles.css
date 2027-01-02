@@ -187,10 +187,15 @@ h1 {
   margin: 22px 0 28px;
 }
 
-.hero-actions {
+.hero-actions,
+.feature-comparison-links {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+.feature-comparison-links {
+  margin-bottom: 24px;
 }
 
 .logo-card {

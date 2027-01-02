@@ -61,5 +61,32 @@ for (const [input, expected] of cases) {
   }
 }
 
+const comparisonPage = fs.readFileSync(
+  path.join(root, "../comparison-shopify.html"),
+  "utf8",
+);
+const introduction = comparisonPage.match(
+  /<section class="comparison-intro container"[^>]*>([\s\S]*?)<\/section>/,
+)?.[1];
+const sources = Array.from(
+  (introduction || "").matchAll(/<(h1|p)\b[^>]*>([^<]+)<\/\1>/g),
+  ([, , copy]) => copy.trim().replace(/\s+/g, " "),
+);
+if (sources.length !== 5) {
+  console.error("Expected a Shopify comparison heading and four paragraphs.");
+  failures += 1;
+}
+for (const locale of context.window.ModaI18n.supportedLocales()) {
+  const catalogue = context.window.MODA_TRANSLATIONS.messages[locale];
+  for (const source of sources) {
+    const translation = catalogue[source];
+    if (!translation?.trim() || (locale !== "en" && translation === source)) {
+      console.error(`${locale}: missing Shopify comparison translation for "${source}"`);
+      failures += 1;
+    }
+  }
+}
+
 if (failures) process.exit(1);
 console.log(`Locale resolution checks passed: ${cases.size} cases`);
+console.log(`Shopify comparison copy checked in ${context.window.ModaI18n.supportedLocales().length} locales.`);
