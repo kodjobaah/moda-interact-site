@@ -1,0 +1,325 @@
+.comparison-intro {
+  padding-top: clamp(3rem, 7vw, 5.25rem);
+  padding-bottom: 2.25rem;
+}
+
+.comparison-intro h1 {
+  max-width: 18ch;
+  line-height: 1.08;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  margin: 0 0 1.25rem;
+  color: var(--brand-900);
+}
+
+.comparison-intro p {
+  max-width: 72ch;
+  color: var(--muted);
+  margin: 0 0 0.85rem;
+}
+
+.comparison-intro .comparison-lead {
+  color: var(--ink);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 600;
+}
+
+.comparison-references {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.15rem;
+  padding: 0;
+  margin: 0.4rem 0 1.25rem;
+  list-style: none;
+  color: var(--brand-800);
+  font-size: 0.875rem;
+}
+
+.comparison-references a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.comparison-intro .comparison-file-note {
+  margin: 0.6rem 0 0;
+}
+
+.comparison-layout {
+  width: min(90rem, calc(100% - 2rem));
+  margin-bottom: clamp(3rem, 6vw, 5.25rem);
+}
+
+.comparison-panel {
+  min-width: 0;
+  padding: clamp(0.8rem, 2.5vw, 1.6rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.comparison-toolbar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem 1.5rem;
+}
+
+.comparison-toolbar h2 {
+  margin: 0;
+  line-height: 1.2;
+  color: var(--brand-900);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.comparison-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.9rem;
+  max-width: 100%;
+}
+
+.comparison-controls[hidden],
+.feature-matrix-scroll[hidden] {
+  display: none;
+}
+
+.comparison-controls label {
+  min-width: 0;
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.comparison-controls input,
+.comparison-controls select {
+  width: min(16rem, 100%);
+  min-height: 2.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.comparison-controls select {
+  padding-inline-end: 1.25rem;
+}
+
+.comparison-key ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.comparison-key li > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.comparison-hint {
+  margin: 0.55rem 0 0.45rem;
+}
+
+.feature-matrix-scroll {
+  --matrix-company-width: clamp(8rem, 22vw, 16rem);
+  --matrix-heading-height: 4.75rem;
+  max-height: min(37rem, 68vh);
+  max-height: min(37rem, 68svh);
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  scrollbar-color: var(--brand-500) var(--brand-100);
+}
+
+.feature-matrix-scroll:focus-visible,
+.comparison-controls input:focus-visible,
+.comparison-controls select:focus-visible {
+  outline: 2px solid var(--brand-700);
+  outline-offset: 3px;
+}
+
+.feature-matrix {
+  min-width: 100%;
+  width: max-content;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.feature-matrix th,
+.feature-matrix td {
+  min-width: 8.5rem;
+  max-width: 10rem;
+  padding: 0.68rem 0.75rem;
+  border-block-end: 1px solid var(--line);
+  text-align: center;
+  background: var(--matrix-row-color, var(--surface));
+  overflow-wrap: anywhere;
+}
+
+.feature-matrix th {
+  font-weight: 650;
+}
+
+.feature-matrix thead {
+  --matrix-row-color: var(--brand-100);
+}
+
+.feature-matrix thead th {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  vertical-align: middle;
+  color: var(--brand-900);
+}
+
+.feature-matrix .feature-company {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: var(--matrix-company-width);
+  min-width: var(--matrix-company-width);
+  max-width: var(--matrix-company-width);
+  border-inline-end: 1px solid var(--line);
+  text-align: start;
+}
+
+.feature-matrix thead .feature-company {
+  z-index: 6;
+}
+
+.feature-matrix tbody tr:nth-child(even) {
+  --matrix-row-color: var(--surface-soft);
+}
+
+.feature-matrix .feature-reference {
+  --matrix-row-color: #dceee3;
+  color: var(--brand-900);
+}
+
+.feature-matrix .feature-reference > * {
+  position: sticky;
+  top: var(--matrix-heading-height);
+  z-index: 3;
+  border-block-end-color: var(--brand-500);
+}
+
+.feature-matrix .feature-reference .feature-company {
+  z-index: 5;
+  font-weight: 800;
+}
+
+.feature-status {
+  min-width: 1.4rem;
+  height: 1.4rem;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 0.3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.feature-status--yes {
+  background: #d9eee0;
+  color: #1d5c3d;
+}
+
+.feature-status--partial {
+  background: #fbedd9;
+  color: #814c1f;
+}
+
+.feature-status--unknown {
+  color: #56675e;
+}
+
+.feature-status--limited {
+  background: #f9e9e7;
+  color: #8d3732;
+}
+
+.comparison-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.comparison-result,
+.comparison-method {
+  margin: 0.7rem 0 0;
+}
+
+@media (max-width: 560px) {
+  .comparison-layout {
+    width: calc(100% - 1rem);
+  }
+
+  .comparison-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .feature-matrix-scroll {
+    --matrix-company-width: clamp(7.25rem, 34vw, 10rem);
+  }
+
+  .feature-matrix th,
+  .feature-matrix td {
+    min-width: 7rem;
+    max-width: 8.5rem;
+    padding: 0.5rem;
+  }
+
+  .feature-matrix .feature-company {
+    min-width: var(--matrix-company-width);
+    max-width: var(--matrix-company-width);
+  }
+}
+
+/* Platform selection shared by the comparison pages. */
+.comparison-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.35rem;
+}
+
+.comparison-platforms a {
+  border: 1px solid #c5d6dc;
+  border-radius: 0.5rem;
+  color: #183b4a;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.85rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.comparison-platforms a:hover {
+  border-color: #25616d;
+  text-decoration: underline;
+}
+
+.comparison-platforms a[aria-current="page"] {
+  background: #173f50;
+  border-color: #173f50;
+  color: #fff;
+}
