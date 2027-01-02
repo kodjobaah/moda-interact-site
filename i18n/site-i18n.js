@@ -236,7 +236,7 @@
 
   function updateInternalLinks(locale) {
     document.querySelectorAll("a[href]").forEach((anchor) => {
-      if (anchor.closest("[data-i18n-ignore]")) return;
+      if (anchor.hasAttribute("download") || anchor.closest("[data-i18n-ignore]")) return;
       const original = anchor.dataset.i18nHref || anchor.getAttribute("href");
       if (!anchor.dataset.i18nHref) anchor.dataset.i18nHref = original;
       anchor.setAttribute("href", appendLanguageToHref(original, locale));
